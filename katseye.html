@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katseye</title>
+    <style>
+        body{
+            background-color: rgb(59, 61, 120);
+        }
+
+        h1{
+            position: relative;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 100px;
+            text-align: center;
+            color :rgb(255, 254, 253);
+            border: 1px dashed rgba(255, 255, 255, 0.675);
+        }
+
+        h2{
+           position: relative;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 100px;
+            text-align: center;
+        }
+
+        p{
+            position: relative;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 20px;
+            text-align: center;
+            color :rgb(255, 254, 253);
+        }
+
+        img{
+            size: 300px;
+            border: 2px dashed white;
+        }
+        
+        a{
+            position: relative;
+            color: aliceblue;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .logo{
+            text-align: center;
+        }
+        
+        .image2{
+            text-align: center;
+        }
+
+        audio{
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .dani{
+            color: rgb(166, 207, 243);
+        }
+
+        .yoonchae2{
+            color: pink;
+        }
+
+        .sophia{
+            color:rgb(208, 169, 244);
+        }
+
+        .manon{
+            color: rgb(234, 234, 149);
+        }
+
+        .lara{
+            color: rgb(196, 250, 196);
+        }
+
+        .megan{
+            color:rgb(235, 201, 127);
+        }
+
+.daniela,
+.yoonchae1,
+.sophia1,
+.manon1,
+.lara1,
+.megan1 {
+    margin: 30px 0 40px 0;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+    border: 1px dashed rgba(255, 255, 255, 0.675);
+}
+
+.daniela img,
+.yoonchae1 img,
+.sophia1 img,
+.manon1 img,
+.lara1 img,
+.megan1 img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    justify-self: center;
+}
+
+.daniela h2,
+.yoonchae1 h2,
+.sophia1 h2,
+.manon1 h2,
+.lara1 h2,
+.megan1 h2 {
+    font-size: 55px;
+    margin: 0 0 15px 0;
+}
+
+.member-text {
+    color: white;
+    font-family: Cambria, Georgia, serif;
+    font-size: 19px;
+    line-height: 1.6;
+    padding: 15px;
+}
+
+.yoonchae1 img,
+.megan1 img {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.yoonchae1 .member-text,
+.megan1 .member-text {
+    grid-column: 1;
+    grid-row: 1;
+    text-align: right;
+}
+
+@media (max-width: 650px) {
+    .daniela,
+    .yoonchae1,
+    .sophia1,
+    .manon1,
+    .lara1,
+    .megan1 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .yoonchae1 img,
+    .megan1 img,
+    .yoonchae1 .member-text,
+    .megan1 .member-text {
+        grid-column: 1;
+        grid-row: auto;
+        text-align: center;
+    }
+
+    .member-text {
+        text-align: center;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="logo">
+    <img src="Katseye_logo_with_motif.svg.webp" width="300px">
+    </div>
+    <p>Katseye is a girl group formed in 2024, based in Los Angeles. The group consists of six members: Daniela Avanzini, Lara Raj, Manon Bannerman, Megan Skiendiel, Sophia Laforteza, and Yoonchae Jeung</p>
+
+     <div class="image2">
+     <img src="katseye-sis-soft-is-strong1709368910-1757379671.jpeg" width="700px">
+     </div>
+<div></div>
+ <audio class="custom-audio" controls>
+  <source src="Debut MV (Choreography Ver.)  KATSEYE.mp3" type="audio/mpeg">
+</audio>
+<h1>MEMBERS</h1>
+
+<section class="daniela">
+    <img src="dani.jpeg" alt="Daniela">
+
+    <div class="member-text">
+        <h2 class="dani">Daniela</h2>
+        <p>
+          A talented singer and dancer from the United States, Daniela is known for her powerful dance skills, energetic performances, and Latin American heritage. She brings confidence and charisma to KATSEYE. Her Dream charm is the Guardian Shield.
+        </p>
+    </div>
+</section>
+
+<section class="yoonchae1">
+    <img src="yoonchae.jpeg" alt="Yoonchae">
+
+    <div class="member-text">
+        <h2 class="yoonchae2">Yoonchae</h2>
+        <p>
+            Originally from South Korea, Yoonchae is the youngest member of KATSEYE. She is known for her sweet personality, impressive dancing, and ability to shine on stage. Her dream charm is the soothing shell.
+        </p>
+    </div>
+</section>
+
+<section class="sophia1">
+    <img src="sophia.jpeg" alt="Sophia">
+
+    <div class="member-text">
+        <h2 class="sophia">Sophia</h2>
+        <p>
+            Originally from the Philippines, Sophia is known for her beautiful vocals, leadership, and warm personality. She has loved singing since childhood and brings a strong presence to the group. Her dream charm is the Dream Anchor.
+        </p>
+    </div>
+</section>
+
+<section class="manon1">
+    <div class="member-text">
+        <h2 class="manon">Manon</h2>
+        <p>
+            Born in Switzerland, Manon brings a unique blend of Swiss, Italian, and Ghanaian heritage to KATSEYE. She is known for her elegant visuals, charming personality, and confident stage presence. Her dream charm is the Stellar Tiara.
+        </p>
+    </div>
+
+    <img src="images (6).jpeg" alt="Manon">
+</section>
+
+<section class="lara1">
+    <img src="images (7).jpeg" alt="Lara">
+
+    <div class="member-text">
+        <h2 class="lara">Lara</h2>
+        <p>
+            An Indian-American singer, Lara is recognized for her powerful vocals, unique style, and confidence. She is passionate about music and representation in the entertainment industry. Her dream charm is the Limitless Key.
+        </p>
+    </div>
+</section>
+
+<section class="megan1">
+    <div class="member-text">
+        <h2 class="megan">Megan</h2>
+        <p>
+Originally from Honolulu, Hawaii, Megan is a talented singer, dancer, and performer. She is known for her versatile skills, playful personality, and captivating stage presence. Her dream charm is the Dual Cherry.        </p>
+    </div>
+
+    <img src="megan.jpg" alt="Megan">
+</section>
+</body>
+</html>
